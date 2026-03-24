@@ -1,5 +1,5 @@
 #  Keylogger & Advanced Detector Suite
-
+> ** Academic Context:** This project was developed as a supplementary assignment for the **System and Network Security** (*Sicurezza dei Sistemi e delle Reti* - 6 CFU) exam
 This repository offers a complete educational suite that includes both an operational Keylogger module for offensive testing and an advanced Keylogger Detector based on behavioral and heuristic analysis. The project illustrates how modern user-space information stealers operate and how defense systems can detect them, overcoming the limitations of traditional signature-based antivirus software.
 
 ---
